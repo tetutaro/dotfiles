@@ -68,8 +68,8 @@ fi
 
 # rust
 if [[ -z $(command -v rust) ]]; then
-    mise install rust@1.99.0
-    mise use rust@1.99.0
+    mise install rust@latest
+    mise use rust@latest
 fi
 
 # herdr
@@ -88,8 +88,8 @@ fi
 
 # python
 if [[ ! -d ${HOME}/.local/share/mise/installs/python ]]; then
-    mise install python@3.13.16
-    mise use python@3.13.16
+    mise install python@3.13.18
+    mise use python@3.13.18
 fi
 
 # uv
@@ -106,8 +106,8 @@ fi
 
 # nodejs
 if [[ -z $(command -v node) ]]; then
-    mise install node@24.21.0
-    mise use node@24.21.0
+    mise install node@26.15.1
+    mise use node@26.15.1
 fi
 
 # yarn
@@ -122,8 +122,8 @@ fi
 
 # golang
 if [[ -z $(command -v go) ]]; then
-    mise install golang@1.27.2
-    mise use golang@1.27.2
+    mise install golang@latest
+    mise use golang@latest
 fi
 
 # docker
@@ -149,9 +149,9 @@ EOF
         # NVIDIA Container Toolkit
         curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg && curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list | sed 's#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g' | sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
         sudo apt update
-        export NVIDIA_CONTAINER_TOOLKIT_VERSION=1.20.1-1 sudo apt-get install -y nvidia-container-toolkit=${NVIDIA_CONTAINER_TOOLKIT_VERSION} nvidia-container-toolkit-base=${NVIDIA_CONTAINER_TOOLKIT_VERSION} libnvidia-container-tools=${NVIDIA_CONTAINER_TOOLKIT_VERSION} libnvidia-container1=${NVIDIA_CONTAINER_TOOLKIT_VERSION}
+        NVIDIA_CONTAINER_TOOLKIT_VERSION=1.20.3-1 sudo apt install -y nvidia-container-toolkit=${NVIDIA_CONTAINER_TOOLKIT_VERSION} nvidia-container-toolkit-base=${NVIDIA_CONTAINER_TOOLKIT_VERSION} libnvidia-container-tools=${NVIDIA_CONTAINER_TOOLKIT_VERSION} libnvidia-container1=${NVIDIA_CONTAINER_TOOLKIT_VERSION}
         sudo nvidia-ctk runtime configure --runtime=docker
-	    sudo systemctl restart docker
+        sudo systemctl restart docker
     fi
 fi
 
