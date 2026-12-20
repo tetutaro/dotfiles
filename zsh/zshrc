@@ -41,7 +41,7 @@ if [[ ${os} == "Linux" ]]; then
     export SHELL=/usr/bin/zsh
     export XDG_CONFIG_HOME=${HOME}/.config
     export XDG_DATA_HOME=${HOME}/.config
-    export XDG_DATA_DIRS=/usr/share/budgie-desktop:/usr/share:/var/lib/snapd/desktop:/var/lib/flatpak/exports/share
+    export XDG_DATA_DIRS=/usr/share:/var/lib/snapd/desktop:/var/lib/flatpak/exports/share
     if [[ -d "${HOME}/.config/flatpak/exports/share" ]]; then
         export XDG_DATA_DIRS=${XDG_DATA_DIRS}:${HOME}/.config/flatpak/exports/share
     fi
@@ -57,6 +57,7 @@ if [[ ${os} == "Linux" ]]; then
     alias pbpaste="xsel --output --clipboard"
     alias open="xdg-open"
     alias vi="vim"
+    alias flatpak="LC_ALL=C flatpak"
 elif [[ ${os} == "Darwin" ]]; then
     export SHELL=/usr/local/bin/zsh
     alias ls="ls -FGv"
