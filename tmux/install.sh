@@ -28,6 +28,5 @@ if [ "${os}" == "Linux" ]; then
 else
     safe_link ${PWD}/copy.macosx.conf ${HOME}/.config/tmux/copy.conf
 fi
-safe_link ${PWD}/status.conf ${HOME}/.config/tmux/status.conf
 safe_link ${PWD}/style.conf ${HOME}/.config/tmux/style.conf
 safe_link ${PWD}/tmux-powerline ${HOME}/.config/tmux-powerline

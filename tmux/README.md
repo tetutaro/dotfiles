@@ -11,7 +11,6 @@
     * `tmux.zsh` -> `~/.config/zsh/tmux.zsh` (overwrite)
     * `tmux.conf` -> `~/.config/tmux/tmux.conf`
     * `copy.ubuntu.conf`/`copy.macosx.conf` -> `~/.config/tmux/copy.conf`
-    * `status.conf` -> `~/.config/tmux/status.conf`
     * `style.conf` -> `~/.config/tmux/style.conf`
 
 ## What to do
@@ -31,9 +30,6 @@
     * configuration of plugins
 * `copy.conf`
     * copy to the system clipboard
-* `status.conf`
-    * dummy file
-    * this will be replaced by [powerline](/powerline/) (if you use)
 * `style.conf`
     * color configuration for tmux-specific parts
     * this will be replaced by [color_scheme](/color_scheme/) (if you use)
