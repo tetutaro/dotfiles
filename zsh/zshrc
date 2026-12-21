@@ -124,6 +124,8 @@ setopt long_list_jobs
 setopt prompt_subst
 ## Scripts and Functions
 setopt multios
+## invalidate bracket paste mode
+unset zle_bracketed_paste
 ##########################################################################
 ## history
 HISTFILE=${HOME}/.zsh_history
